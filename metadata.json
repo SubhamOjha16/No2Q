@@ -1,0 +1,6 @@
+{
+  "name": "No2Q",
+  "description": "AI-Powered Digital Queue Management Platform that eliminates physical waiting, allowing users to join live queues remotely and businesses to streamline operations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
